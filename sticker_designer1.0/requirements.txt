@@ -1,0 +1,22 @@
+# ─────────────────────────────────────────────────────
+#  Sticker Layout Designer v2.0 — Requirements
+#  Run:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────
+
+# Core UI framework
+customtkinter>=5.2.0
+
+# Image rendering, preview and PNG export
+Pillow>=10.0.0
+
+# PDF export (print-ready vector output)
+reportlab>=4.0.0
+
+# Excel (.xlsx) mail-merge support
+openpyxl>=3.1.0
+
+# Barcode generation (Code128, EAN-13, EAN-8, Code39, UPCA …)
+python-barcode>=0.15.1
+
+# QR code generation
+qrcode[pil]>=7.4.2

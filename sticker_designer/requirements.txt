@@ -1,0 +1,6 @@
+customtkinter
+Pillow
+reportlab
+openpyxl
+qrcode
+python-barcode

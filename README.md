@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/25488542/README.md)
+
 # 🏷 Sticker Layout Designer  v2.0
 ### Professional Desktop Label Design Tool
 
